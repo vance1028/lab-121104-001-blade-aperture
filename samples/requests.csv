@@ -1,0 +1,8 @@
+case,arrival,operator,operation,receipt,sector_low,sector_high,not_before,expires,mode
+both,2,L2,reserve,P1,0,8,14,20,fast-or-full
+both,2,L2,reserve,P2,4,8,20,29,full
+both,3,L3,request,X3,0,4,14,14,fast
+both,3,L1,reserve,R5,0,4,5,5,fast-or-full
+both,12,L1,request,T4,0,4,14,14,previous-tail
+both,13,L3,retry,X3,0,4,14,14,fast
+both,28,L2,repeat,P1,0,8,14,20,fast-or-full

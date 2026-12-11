@@ -1,0 +1,8 @@
+first_cycle,last_cycle,step,observation
+1,3,unknown,A-and-B
+4,4,1,index-reacquired
+5,16,0,stable
+17,20,1,forward
+21,22,0,stable
+23,26,1,forward
+27,36,0,stable
